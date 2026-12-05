@@ -19,7 +19,7 @@ tap "clok/sm", trusted: true
 tap "common-fate/granted", trusted: true
 tap "go-delve/delve", trusted: true
 tap "hashicorp/tap", trusted: true
-tap "homebrew/cask", trusted: true
+#tap "homebrew/cask", trusted: true
 tap "jsdelivr/globalping", trusted: true
 
 #brew "act"
@@ -225,6 +225,7 @@ cask "1password-cli"
 #cask "alfred"
 #cask "altair-graphql-client"
 #cask "amazon-chime"
+#cask "antigravity-cli"
 #cask "appcleaner"
 #cask "authy"
 #cask "azure-cli"

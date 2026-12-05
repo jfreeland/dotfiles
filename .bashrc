@@ -374,3 +374,12 @@ export DIRENV_LOG_FORMAT=""
 if [[ "$DEBUG" == "1" ]]; then print_time; fi
 eval "$(direnv hook bash)"
 eval "$(mise activate bash)"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/jfreeland/.cache/lm-studio/bin"
+# End of LM Studio CLI section
+
+# >>> grok installer >>>
+export PATH="$HOME/.grok/bin:$PATH"
+[[ -r "$HOME/.grok/completions/bash/grok.bash" ]] && source "$HOME/.grok/completions/bash/grok.bash"
+# <<< grok installer <<<
