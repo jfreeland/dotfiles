@@ -6,6 +6,7 @@
 .config/nvim/lua/plugins/_*
 !.config/ghostty
 !.config/direnv
+!.config/rex
 !.config/nvim/lua/plugins/_sql
 
 .ssh/*
